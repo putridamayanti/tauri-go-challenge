@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.input-label {
+    @apply w-full text-[12px] text-gray-600;
+}
+
+.input {
+    @apply w-full px-4 py-2 border border-gray-200 rounded-lg text-sm;
+}
+
+.button-primary {
+    @apply px-4 py-1.5 bg-indigo-500 !text-white text-sm rounded-lg;
+}
+
+.button-secondary {
+    @apply px-4 py-1.5 bg-violet-500 !text-white text-sm rounded-lg;
+}
